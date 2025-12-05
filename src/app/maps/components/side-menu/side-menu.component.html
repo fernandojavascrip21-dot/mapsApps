@@ -1,0 +1,41 @@
+<!-- Navbar mínima: SOLO el botón -->
+<nav class="navbar navbar-light bg-light  p-2
+            position-fixed top-0 start-0 m-3 rounded shadow"
+     style="z-index:1050;">
+  <button
+    class="navbar-toggler  border-0 shadow-none m-0"
+    type="button"
+    data-bs-toggle="collapse"
+    data-bs-target="#navbarNav"
+    aria-controls="navbarNav"
+    aria-expanded="false"
+    aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+</nav>
+
+<!-- Menú colapsable (no visible hasta hacer clic) -->
+<div class="collapse" id="navbarNav">
+  <ul class="navbar-nav bg-light bg-opacity-75 p-3 rounded shadow"
+      style="position: fixed; top: 70px; left: 20px; z-index:1049;">
+    <li class="nav-item"
+        *ngFor="let item of menuItem"
+        routerLinkActive="active">
+      <a class="nav-link"
+         [routerLink]="item.router"
+         routerLinkActive="active"
+         [routerLinkActiveOptions]="{ exact: true }">
+        {{ item.name }}
+      </a>
+    </li>
+  </ul>
+</div>
+
+
+
+
+
+
+
+
+

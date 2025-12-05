@@ -1,0 +1,12 @@
+/* Opcional: resaltar más el link activo */
+.nav-link.active {
+  font-weight: 600;
+ background-color: antiquewhite;
+}
+
+ul{
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 999;
+}

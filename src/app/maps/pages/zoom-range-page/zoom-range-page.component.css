@@ -1,0 +1,24 @@
+#map{
+  width: 100dvw;
+  height: 100vh;
+}
+
+/* Panel flotante: SIEMPRE arriba */
+.floating-range{
+  position: fixed;          /* fijo al viewport */
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;           /* esquina inferior derecha */
+             /* > que controles de Mapbox y componentes Bootstrap */
+
+  /* que el fondo no bloquee clicks del mapa salvo en los botones */
+  
+}
+
+/* Contenido y botones: columna o fila según prefieras */
+.floating-content{
+  display: grid;
+  grid-auto-flow: column;   /* botones en fila */
+  justify-content: end;     /* a la derecha */
+  /* los botones sí capturan clics */
+}

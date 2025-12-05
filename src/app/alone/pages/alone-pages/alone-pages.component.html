@@ -1,0 +1,18 @@
+<div class="row">
+  <div class="col-2"></div>
+  <div class="col-10">
+    <h1>Standalone Component- Page</h1>
+    <hr>
+
+    <div class="row">
+      <div class="col">
+        <p>Este componente no necesita ser importado en un modulo</p>
+        <p>Es por que es su propio modulo</p>
+
+
+        <!--*Contador-->
+        <counter-alone #valor [counter]="20" (ValorCounter)="recibirMensaje($event)" ></counter-alone>
+      </div>
+    </div>
+  </div>
+</div>
